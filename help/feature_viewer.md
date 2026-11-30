@@ -8,8 +8,11 @@ The feature viewer is a comprehensive graphical representation of protein sequen
 The feature viewer facilitates understanding of multiple aspects of a protein's function by providing an overview of all the protein's features in a single graphical view.
 
 ## Navigating the feature viewer
+The feature viewer shows features annotated to amino acid residues or regions from the N- to C-terminus of a protein. Amino acid residue numbers are displayed and navigable on the grey bar at the top of the graphic. The sliders at either end of the grey bar can be dragged along the sequence to zoom in or out on a sequence region. Alternatively, hold ctrl + scroll to zoom in or out on the cursor's position.
 
 Protein features are displayed in tracks. Each track represents a biological category of features, many of which can be expanded into sub-tracks for a more detailed overview. Selecting a feature displays more detailed information, including the amino acid residue numbers involved, feature description and source of the data. Selecting a feature also results in a yellow vertical highlight at those amino acid residues across all tracks on the feature viewer, which assists in identification of co-occurring features at those residues.
+
+Feature viewer tracks are customizable by clicking the ‘Customize’ option above the tracks. The toggle feature allows tracks to be hidden or displayed, and the arrow buttons allow reordering of the tracks. The order of sub-tracks within a track category is also customizable. The ‘Reset to default’ option returns the feature viewer to its default display settings and the ‘Toggle all off’ option hides all tracks. The ‘Done’ option closes the track customization tools and retains the customization settings.
 
 When 3D structure information is available for a protein, an interactive graphic of the structure is shown below the feature table, with options below the graphic to change the structure shown (if [multiple structures are available](https://www.uniprot.org/help/structure_section#structure_coverage)). Selecting a feature in the feature viewer  highlights the residues involved on the 3D structure graphic, provided that the structure covers the [sequence portion](https://www.uniprot.org/help/structure_subseq) on which the feature occurs.
 
