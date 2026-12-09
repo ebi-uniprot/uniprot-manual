@@ -8,13 +8,17 @@ categories: About_UniProt,Publications,help
 
 If you find UniProt useful, please consider citing our latest publication:
 
-The UniProt Consortium  
-**UniProt: the Universal Protein Knowledgebase in 2025**   
-[Nucleic Acids Res. 53:D609–D617 (2025)](https://doi.org/10.1093/nar/gkae1010)
+The UniProt Consortium 
+**UniProt: the Universal Protein Knowledgebase in 2027**
+[Nucleic Acids Research, gkag1225](https://doi.org/10.1093/nar/gkag1225)
 
 ...or choose the publication that best covers the UniProt aspects or components you used in your work:
 
 ## 2025
+The UniProt Consortium  
+**UniProt: the Universal Protein Knowledgebase in 2025**   
+[Nucleic Acids Res. 53:D609–D617 (2025)](https://doi.org/10.1093/nar/gkae1010)
+
 Ahmad S, da Costa Gonzales L J, Bowler-Barnett E H, Rice D L, Kim M, Wijerathne S, Luciani A, Kandasaamy S, Luo J, Watkins X, Turner E, Martin M J, UniProt Consortium
 **The UniProt website API: facilitating programmatic access to protein knowledge**
 [Nucleic Acids Research, gkaf394 (2025)](https://doi.org/10.1093/nar/gkaf394)
