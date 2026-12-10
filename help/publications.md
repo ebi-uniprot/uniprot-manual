@@ -8,8 +8,8 @@ categories: About_UniProt,Publications,help
 
 If you find UniProt useful, please consider citing our latest publication:
 
-The UniProt Consortium 
-**UniProt: the Universal Protein Knowledgebase in 2027**
+The UniProt Consortium  
+**UniProt: the Universal Protein Knowledgebase in 2027**  
 [Nucleic Acids Research, gkag1225](https://doi.org/10.1093/nar/gkag1225)
 
 ...or choose the publication that best covers the UniProt aspects or components you used in your work:
